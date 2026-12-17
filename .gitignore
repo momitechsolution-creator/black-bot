@@ -1,0 +1,6 @@
+node_modules/
+.env
+session/*.json
+!session/xeon.js
+*.zip
+.DS_Store

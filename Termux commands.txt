@@ -1,0 +1,25 @@
+1. apt update
+
+2. apt upgrade -y
+
+3. pkg update && pkg upgrade -y
+
+4. pkg install bash -y
+
+5. pkg install git -y
+
+6. pkg install nodejs -y
+
+7. pkg install ffmpeg -y
+
+8. pkg install wget -y
+
+9. pkg install imagemagick -y
+
+10. termux-setup-storage
+
+11. cd BLACK-SHADOW
+
+12. npm install
+
+13. npm start
